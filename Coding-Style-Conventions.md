@@ -4,9 +4,7 @@ Conventions
 
     const int BASE_HEALTH; // constants in caps
 
-    private int _maxHealth; // start private class variables with an underscore for clarity
-
-    private int _currentHealth;
+    private int _currentHealth; // start private class variables with an underscore for clarity
     public int CurrentHealth { // use CamelCase for public accessors
         get { return _currentHealth; }
         private set { _currentHealth = value; }
