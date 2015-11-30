@@ -1,6 +1,7 @@
 For the C#, code the goal is to be clear and concise. "Thing" is not a proper name for a variable in any context; try to be specific, especially with public functions and variables
 
 Conventions
+
 `const int BASE_HEALTH; // constants in caps`
 
 `private float _maxHealth; // start private class variables with an underscore for clarity`
