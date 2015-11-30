@@ -12,5 +12,5 @@ Conventions
         private set { _currentHealth = value; }
     }
 
-`public DoAction() { // and ALL function names`
-`}`
+    public DoAction() { // and ALL function names
+    }
