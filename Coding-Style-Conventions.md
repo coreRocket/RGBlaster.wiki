@@ -14,3 +14,9 @@ Conventions
 
     public DoAction() { // and ALL function names
     }
+
+    enum EnemyType { // and pretty much every data type
+        Light,
+        Medium,
+        Heavy
+    }
