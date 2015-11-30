@@ -6,11 +6,11 @@ Conventions
 
 `private float _maxHealth; // start private class variables with an underscore for clarity`
 
-`private int _currentHealth;
-public int CurrentHealth { // use CamelCase for public accessors
-    get { return _currentHealth; }
-    private set { _currentHealth = value; }
-}
+`private int _currentHealth;`
+`public int CurrentHealth { // use CamelCase for public accessors`
+`    get { return _currentHealth; }`
+`    private set { _currentHealth = value; }`
+`}`
 
-public DoAction() { // and ALL function names
-}`
+`public DoAction() { // and ALL function names`
+`}`
