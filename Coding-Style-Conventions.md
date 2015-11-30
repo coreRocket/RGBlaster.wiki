@@ -7,15 +7,19 @@ Conventions
     public GameObject baseProjectile; // snakeCase for public variables
 
     private int _currentHealth; // start private class variables with an underscore for clarity
-    public int CurrentHealth { // use CamelCase for public accessors
+    public int CurrentHealth // use CamelCase for public accessors
+    { 
         get { return _currentHealth; }
         private set { _currentHealth = value; }
     }
 
-    public DoAction() { // and ALL function names
+    public DoAction() 
+    { 
+     // and ALL function names
     }
 
-    enum EnemyType { // and pretty much every data type
+    enum EnemyType 
+    { // and pretty much every data type
         Light,
         Medium,
         Heavy
