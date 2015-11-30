@@ -8,8 +8,8 @@ Conventions
 
 `private int _currentHealth;`
 `public int CurrentHealth { // use CamelCase for public accessors`
-`    get { return _currentHealth; }`
-`    private set { _currentHealth = value; }`
+    `get { return _currentHealth; }`
+    `private set { _currentHealth = value; }`
 `}`
 
 `public DoAction() { // and ALL function names`
